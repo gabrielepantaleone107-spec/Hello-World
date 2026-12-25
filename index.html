@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My lists</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <nav id="tabs" aria-label="Your lists"></nav>
+    <form id="new-list">
+      <input id="list-name" type="text" placeholder="New list name" aria-label="New list name" autocomplete="off" required>
+      <button type="submit">Create list</button>
+    </form>
+    <h1 id="title"></h1>
+    <p id="counter" aria-live="polite"></p>
+    <form id="form">
+      <input id="input" type="text" aria-label="New item" autocomplete="off" required>
+      <button type="submit">Add</button>
+    </form>
+    <div class="filters" role="group" aria-label="Filters">
+      <button type="button" data-filter="todo" aria-pressed="false">To do</button>
+      <button type="button" data-filter="completed" aria-pressed="false">Completed</button>
+      <button type="button" id="delete-list">Delete list</button>
+    </div>
+    <ul id="listElement"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

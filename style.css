@@ -1,0 +1,64 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(160deg, #06110d, #0f2e22 60%, #14533a);
+  color: #e6f4ec;
+}
+main {
+  max-width: 34rem;
+  margin: auto;
+  background: #0d1f18;
+  padding: 2rem;
+  border: 1px solid #23503c;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px #0008;
+}
+h1 { margin: 0; }
+#counter { color: #9cc7b1; }
+form { display: flex; gap: .5rem; }
+input[type="text"], button {
+  font: inherit;
+  padding: .65rem .9rem;
+  border-radius: 10px;
+  border: 1px solid #2f664d;
+  color: inherit;
+  background: #12291f;
+}
+input[type="text"] { flex: 1; min-width: 0; }
+button { cursor: pointer; transition: background .2s; }
+button:hover { background: #1c4231; }
+:focus-visible { outline: 2px solid #6ee7a8; outline-offset: 2px; }
+form button {
+  border: 0;
+  font-weight: 600;
+  color: #052014;
+  background: linear-gradient(135deg, #6ee7a8, #22b573);
+}
+form button:hover { background: #6ee7a8; }
+.filters { display: flex; gap: .5rem; margin-top: 1rem; }
+.filters button { border-radius: 99px; padding: .35rem 1rem; }
+.filters button[aria-pressed="true"] { background: #6ee7a8; color: #052014; }
+ul { list-style: none; padding: 0; margin-bottom: 0; }
+li {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  margin-top: .5rem;
+  padding: .5rem .75rem;
+  background: #132d22;
+  border-radius: 12px;
+}
+input[type="checkbox"] { width: 1.1rem; height: 1.1rem; accent-color: #34d399; }
+li span { flex: 1; overflow-wrap: anywhere; }
+li.done span { text-decoration: line-through; opacity: .5; }
+li button { padding: .3rem .6rem; border: 0; background: transparent; color: #9cc7b1; }
+#tabs { display: flex; flex-wrap: wrap; gap: .5rem; }
+#tabs button[aria-pressed="true"] { background: #6ee7a8; color: #052014; }
+#new-list { margin: .75rem 0 1.5rem; }
+#new-list button { background: #1c4231; color: #e6f4ec; }
+.filters { flex-wrap: wrap; }
+#delete-list { margin-left: auto; }
